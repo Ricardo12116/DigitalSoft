@@ -4,4 +4,21 @@
 }
 body{
     background-color: #101827;
+    font-family: 'Space Grotesk', sans-serif;
+}
+#text_inicio{
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+nav a{
+    color: #60A5FA;
+    text-decoration: none;
+}
+.menu{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
 }
