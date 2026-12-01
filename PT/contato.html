@@ -1,25 +1,56 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-PT">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <title>DigitalSoft | Contate-nos</title>
-
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="../style.css" />
+    <title>DigitalSoft | Contacto</title>
   </head>
+
   <body>
     <header>
       <div class="cima">
-        <img id="logo" src="imagens/Logo DigitalSoft.png" />
+        <img id="logo" src="../imagens/Logo DigitalSoft.png" />
       </div>
+      <nav class="linguas">
+        <a href="../EN/contact.html">EN</a>
+        <a href="contato.html">PT</a> 
+      </nav>
       <nav class="menu">
         <a href="inicio.html">Início</a>
         <a href="servicos.html">Serviços</a>
         <a href="projetos.html">Projetos</a>
-        <a href="sobre.html">Sobre nós</a>
-        <a href="contato.html">Contacte-nos</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contacto</a>
       </nav>
     </header>
+    <main id="contacto">
+      <section id="contacto_intro">
+        <h1>Vamos falar sobre o teu próximo projeto</h1>
+        <p>Tens uma ideia para um website? Gostávamos de a conhecer.</p>
+      </section>
+      <section id="contacto_info">
+        <h2>Entra em contacto</h2>
+        <h3>Email</h3>
+        <p>digitalsoft@gmail.com</p>
+        <h3>WhatsApp</h3>
+        <a href="#" target="_blank">
+          Fala connosco diretamente
+        </a>
+      </section>
+      <section id="contacto_form">
+        <h2>Envia-nos uma mensagem</h2>
+        <label for="name">Nome</label>
+        <input type="text" id="name" placeholder="Escreve aqui...">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Escreve aqui...">
+        <label for="subject">Assunto</label>
+        <input type="text" id="subject" placeholder="Escreve aqui...">
+        <label for="message">Mensagem</label>
+        <input type="text" id="message" placeholder="Escreve aqui...">
+        <button type="submit">Enviar mensagem</button>
+        <p>Vamos transformar a tua ideia em realidade!</p>
+      </section>
+    </main>
   </body>
 </html>
