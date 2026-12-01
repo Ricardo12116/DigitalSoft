@@ -136,7 +136,7 @@ h3{
 label{
     color: white;
 }
-@media (max-width: 600px) {
+@media screen and (max-width: 600px) {
     header {
         display: flex;
         flex-direction: column;
