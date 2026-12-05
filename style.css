@@ -123,13 +123,11 @@ p{
 #sobre_nos h2 {
     grid-area: subtitulo;
     text-align: left;
-    transform: translateY(30px) translateX(30px);
 }
 
 .texto_sobre {
     grid-area: texto;
     text-align: left;
-    transform: translateY(0px)  translateX(30px);
     max-width: 600px;
     font-size: larger;
 }
