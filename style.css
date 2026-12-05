@@ -49,7 +49,12 @@
     flex-direction: column;
     align-items: center;
     text-align: center;
-    margin-top: 50px;
+    margin-top: 90px;
+}
+    #texto_inicio a{
+        justify-items: center;
+        text-align: center;
+        margin-top: 40px;
 }
     nav a{
     color: #60A5FA;
@@ -112,7 +117,7 @@ p{
 #sobre_nos h1 {
     grid-area: titulo;
     text-align: center;
-    transform: translateY(-40px);
+    margin-top: 60px;
 }
 
 #sobre_nos h2 {
@@ -131,11 +136,12 @@ p{
 
 .destaque {
     grid-area: destaque;
-    text-align: right;
+    text-align: center;
     font-size: 28px;
     color: white;
     font-weight: bold;
-    transform: translate(-50px, -115px);
+    justify-items: center;
+    margin-top: 30px;
     
 }
 h3{
