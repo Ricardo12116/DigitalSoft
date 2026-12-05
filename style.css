@@ -51,11 +51,11 @@
     text-align: center;
     margin-top: 90px;
 }
-    #botao{
-        justify-items: center;
-        margin-top: 30px;
+    .botao{
         display: flex;
         justify-content: center;
+        position:relative;
+        top: 50px;
     }
     nav a{
     color: #60A5FA;
@@ -206,7 +206,7 @@ p{
 header {
     position: relative;
 }
-#botao{
+.botao{
     display: flex;
     justify-content: center;
     position:relative;
