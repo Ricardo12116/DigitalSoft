@@ -99,9 +99,6 @@ p{
 #personalizacao {
     margin-bottom: 40px;
 }
-#websites, #design, #personalizacao {
-    margin-top: 80px;
-}
 #sobre_nos {
     display: grid;
     grid-template-columns: 1fr 1fr;
