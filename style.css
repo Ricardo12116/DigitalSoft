@@ -54,6 +54,8 @@
     .botao{
         justify-items: center;
         margin-top: 30px;
+        display: flex;
+        justify-content: center;
     }
     nav a{
     color: #60A5FA;
