@@ -72,12 +72,14 @@ p{
 #servicos {
     display: flex;
     flex-direction: column;
+    gap: 50px;
 }
 #servicos p, #servicos h2{
     text-align: left;
 }
 #introducao {
-    text-align: left;
+    text-align: center;
+    justify-items: center;
 }
 
 #websites {
@@ -92,8 +94,7 @@ p{
 }
 
 #personalizacao {
-    grid-column: 3;
-    grid-row: 2;
+
 }
 #websites, #design, #personalizacao {
     margin-top: 80px;
