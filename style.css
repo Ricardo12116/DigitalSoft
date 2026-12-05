@@ -4,12 +4,12 @@
         display: flex;
         flex-direction: column;
         align-items: center;
-    }
+}
 
     #logo {
         width: 110px;
         margin-top: 20px;
-    }
+}
 
     .linguas {
         position: static;
@@ -17,7 +17,8 @@
         justify-content: flex-end;
         width: 100%;
         margin-top: 10px;
-    }
+        gap: 10px;
+}
 
     .menu {
         position: static;
@@ -26,7 +27,7 @@
         justify-content: center;
         gap: 12px;
         margin-top: 20px;
-    }
+}
     #sobre_nos {
         display: grid;
         grid-template-columns: 1fr;
@@ -37,7 +38,117 @@
             "slogan";
         justify-items: center;
         margin-top: 30px;
-    }
+}
+    body{
+    background-color: #101827;
+    font-family: 'Space Grotesk', sans-serif;
+}
+    #texto_inicio{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 50px;
+}
+    nav a{
+    color: #60A5FA;
+    text-decoration: none;
+}
+    h1, h2{
+    color: white;
+}
+p{
+    color: #AAB6C8;
+}
+.project {
+    padding: 25px;
+}
+#servicos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+#servicos p, #servicos h2{
+    text-align: center;
+}
+#introducao {
+    grid-column: 2;
+    grid-row: 1;
+    text-align: center;
+}
+
+#websites {
+    grid-column: 1;
+    grid-row: 2;
+}
+#websites h2{
+    text-align: center;
+}
+
+#design {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+#personalizacao {
+    grid-column: 3;
+    grid-row: 2;
+}
+#websites, #design, #personalizacao {
+    margin-top: 80px;
+}
+#sobre_nos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "titulo titulo"
+        "subtitulo subtitulo"
+        "texto texto"
+        "destaque destaque";
+    gap: 30px;
+}
+
+#sobre_nos h1 {
+    grid-area: titulo;
+    text-align: center;
+    transform: translateY(-40px);
+}
+
+#sobre_nos h2 {
+    grid-area: subtitulo;
+    text-align: left;
+    transform: translateY(30px) translateX(30px);
+}
+
+.texto_sobre {
+    grid-area: texto;
+    text-align: left;
+    transform: translateY(0px)  translateX(30px);
+    max-width: 600px;
+    font-size: larger;
+}
+
+.destaque {
+    grid-area: destaque;
+    text-align: right;
+    font-size: 28px;
+    color: white;
+    font-weight: bold;
+    transform: translate(-50px, -115px);
+    
+}
+h3{
+    color:#60A5FA;
+}
+#contacto_info a{
+    color:#AAB6C8;
+    text-decoration: none;
+}
+label{
+    color: white;
+}
+
 }
 @media (min-width: 601px) and (max-width: 768px) { /* Telemóvel horizontal e pequenos tablets */
     
@@ -45,7 +156,7 @@
 @media (min-width: 769px) and (max-width: 1024px) { /* Tablet */
 
 }
-@media (min-width: 1025px) {
+@media (min-width: 1025px) { /* PC ou maior */
     #logo{
     width: 150px;
     height: auto;
@@ -54,7 +165,7 @@ body{
     background-color: #101827;
     font-family: 'Space Grotesk', sans-serif;
 }
-#text_home, #texto_inicio{
+ #texto_inicio{
     color: white;
     display: flex;
     flex-direction: column;
