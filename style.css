@@ -51,7 +51,7 @@
     text-align: center;
     margin-top: 90px;
 }
-    .botao{
+    #botao{
         justify-items: center;
         margin-top: 30px;
         display: flex;
@@ -206,7 +206,7 @@ p{
 header {
     position: relative;
 }
-.botao{
+#botao{
     display: flex;
     justify-content: center;
     position:relative;
