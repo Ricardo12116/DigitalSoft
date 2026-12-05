@@ -70,30 +70,25 @@ p{
     padding: 25px;
 }
 #servicos {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
+    display: flex;
+    flex-direction: column;
 }
 #servicos p, #servicos h2{
-    text-align: center;
+    text-align: left;
 }
 #introducao {
-    grid-column: 2;
-    grid-row: 1;
-    text-align: center;
+    text-align: left;
 }
 
 #websites {
-    grid-column: 1;
-    grid-row: 2;
+    text-align: left;
 }
 #websites h2{
-    text-align: center;
+    text-align: left;
 }
 
 #design {
-    grid-column: 2;
-    grid-row: 2;
+    text-align: left;
 }
 
 #personalizacao {
